@@ -1,0 +1,8 @@
+# Database dumps (keep private, do not push to GitHub)
+SQL/
+*.sql
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
